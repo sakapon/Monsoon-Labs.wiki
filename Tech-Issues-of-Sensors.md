@@ -14,4 +14,4 @@
 LeapManager のようなクラスで補助するだけで十分です。
 
 ### 参照
-[Kinect アプリで画面のフリーズを防ぐ](https://sakapon.wordpress.com/2014/12/28/kinect-ui-thread/)
+- [Kinect アプリで画面のフリーズを防ぐ](https://sakapon.wordpress.com/2014/12/28/kinect-ui-thread/)
