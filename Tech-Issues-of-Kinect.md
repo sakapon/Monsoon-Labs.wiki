@@ -16,3 +16,6 @@ Kinect v2 は、1台のPCに1台しか接続できないため、KinectSensor �
 
 ### 参照
 - [Kinect アプリで画面のフリーズを防ぐ](https://sakapon.wordpress.com/2014/12/28/kinect-ui-thread/)
+- [KinectArchWpf](https://github.com/sakapon/Samples-2015/tree/master/KinectSample/KinectArchWpf)
+- [DepthMonitor2](https://github.com/sakapon/Samples-2015/tree/master/KinectSample/DepthMonitor2)
+- [DepthMeasure](https://github.com/sakapon/Tools-2015/tree/master/DepthMeasure/DepthMeasure)
